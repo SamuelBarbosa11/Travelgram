@@ -1,35 +1,35 @@
 header {
-    padding-block: 32px;
+    padding-block: 2rem;
     font: var(--text-md);
+    & .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
 }
 
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
 
 #profile {
     display: flex;
-    gap: 32px;
+    gap: 2rem;
     align-items: center;
-}
 
-#profile > div {
-    max-width: 384px;
-}
+    & > div {
+        max-width: 24rem;
+    }
 
-#profile img {
-    width: 176px;
-    height: 176px;
-    object-fit: cover;
-    border-radius: 50%;
-}
+    & img {
+        width: 11rem;
+        height: 11rem;
+        object-fit: cover;
+        border-radius: 50%;
+    }
 
-#profile h1 {
-    font: var(--text-lg);
-    color: var(--text-color-primary);
-    margin-bottom: 8px;
+    & h1 {
+        font: var(--text-lg);
+        color: var(--text-color-primary);
+        margin-bottom: .5rem;
+    }
 }
 
 #info {
@@ -37,13 +37,33 @@ header .container {
     flex-direction: column;
 
     text-decoration: none;
-    gap: 16px;
+    gap: 1rem;
+
+    & li {
+        display: flex;
+        align-items: center;
+        
+        gap: .5rem;
+        width: 17.5rem;
+    }
 }
 
-#info li {
-    display: flex;
-    align-items: center;
-    
-    gap: 8px;
-    width: 280px;
+@media (width < 80em) {
+    header {
+        & .container {
+            display: grid;
+            justify-content: initial;
+            gap: 2rem;
+        }
+    }
+
+    #profile {
+        display: grid;
+        gap: .5rem;
+
+        & img {
+            width: 7.5rem;
+            height: 7.5rem;
+        }
+    }
 }

@@ -22,7 +22,7 @@ nav {
         }
     }
 
-    @media (width <= 80em) {
+    @media (width < 80em) {
         & ul li:nth-child(2) {
             display: none;
         }
