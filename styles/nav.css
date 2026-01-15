@@ -6,7 +6,7 @@ nav {
     line-height: 0;
     padding-block: 1.25rem;
 
-    & ul {
+    & #primary-menu {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -23,11 +23,17 @@ nav {
     }
 
     @media (width < 80em) {
-        & ul li:nth-child(2) {
+        padding-block: 1rem;
+
+        &.container {
+            padding-inline: 1rem;
+        }
+
+        & #primary-menu li:nth-child(2) {
             display: none;
         }
 
-        & ul li:nth-child(3) {
+        & #primary-menu li:nth-child(3) {
             display: none;
         }
     }
