@@ -1,16 +1,36 @@
 footer {
     display: flex;
     gap: 1rem;
-    margin-block: 24px;
+    margin-block: 1.5rem;
 
-    font: 14px/150% var(--font-family);
-}
+    font: 0.875rem/150% var(--font-family);
 
-footer span:nth-child(1) {
-    margin-right: auto;
-}
+    & span {
+        margin-right: auto;
+    }
 
-footer a:hover {
-    color: blue;
-    text-decoration: none;
+    & .terms {
+        display: flex;
+        gap: 1rem;
+
+        & a:hover {
+            color: cyan;
+            text-decoration: none;
+        }
+    }
+
+    @media (width < 80em) {
+        display: grid;
+        grid-template-rows: 1fr 1fr;
+        justify-items: center;
+
+        & span {
+            grid-row: 1;
+            margin-right: 0;
+        }
+
+        & a {
+            grid-row: 2;
+        }
+    }
 }

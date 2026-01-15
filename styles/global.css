@@ -17,7 +17,7 @@
 
     --text: 1rem/1.5 var(--font-family);
     --text-lg: bold 2rem/125% var(--font-family);
-    --text-md: 14px/170% var(--font-family);
+    --text-md: 0.875rem/170% var(--font-family);
     --text-sm: 12px/170% var(--font-family);
 }
 
